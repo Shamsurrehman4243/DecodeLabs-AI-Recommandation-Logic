@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Tech Stack Recommender</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e9eeee;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 50px auto;
+            background: rgb(105, 196, 230);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: rgb(11, 132, 207);
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .card {
+            margin-top: 15px;
+            padding: 15px;
+            background: #eff5f4;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .role {
+            font-weight: bold;
+        }
+
+        .match {
+            color: green;
+        }
+
+        .skills {
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>AI Tech Stack Recommender</h2>
+
+    <select id="skill1"></select>
+    <select id="skill2"></select>
+    <select id="skill3"></select>
+
+    <button onclick="getRecommendation()">Recommend</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
